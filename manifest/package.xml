@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+ 
+<types>
+<members>Reimbursement_Management_System</members>
+<name>CustomApplication</name>
+</types>
+ 
+<types>
+<members>Expense_Claim__c</members>
+<name>CustomObject</name>
+</types>
+ 
+<types>
+<members>Reimbursement_Analytics_Home</members>
+<name>FlexiPage</name>
+</types>
+ 
+<types>
+<members>Employee_Expense_Submission_Wizard</members>
+<name>Flow</name>
+</types>
+ 
+<types>
+<members>Expense_Claim__c.Expense_Sequential_Approval_Process</members>
+<name>ApprovalProcess</name>
+</types>
+
+<types>
+<members>Reimbursement Employee Platform</members>
+<members>Reimbursement Management</members>
+<name>Profile</name>
+</types>
+
+<types>
+<members>Director</members>
+<members>Manager</members>
+<members>Employee</members>
+<name>Role</name>
+</types>
+
+<types>
+<members>Expense_Claim__c</members>
+<name>CustomTab</name>
+</types>
+ 
+    <version>66.0</version>
+</Package>
+ 
